@@ -1,13 +1,16 @@
 ---
 import "../../styles/global.css";
+import DefaultLayout from "../../layouts/DefaultLayout.astro";
 ---
 
-<nav>
-    <ul class="flex space-x-3">
-        <li><a href="/docs">Home</a></li>
-        <li><a href="guides/example">Guides</a></li>
-        <li><a href="reference/example">Reference</a></li>
-    </ul>
-</nav>
+<DefaultLayout>
+    <nav>
+        <ul class="flex space-x-3">
+            <li><a href="/docs">Home</a></li>
+            <li><a href="guides/example">Guides</a></li>
+            <li><a href="reference/example">Reference</a></li>
+        </ul>
+    </nav>
+</DefaultLayout>
 
 
